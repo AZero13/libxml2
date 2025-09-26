@@ -7921,6 +7921,7 @@ xmlXPathLangFunction(xmlXPathParserContext *ctxt, int nargs) {
     val = xmlXPathValuePop(ctxt);
     lang = val->stringval;
     cur = ctxt->context->node;
+    theLang = NULL;
     while (cur != NULL) {
         if (xmlNodeGetAttrValue(cur, BAD_CAST "lang", XML_XML_NAMESPACE,
                                 &theLang) < 0)
